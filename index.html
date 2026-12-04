@@ -1,4 +1,5 @@
-<!DOCTYPE html>
+<!--ARTS MEDIA AND CREATIVITY-->
+<!DOCTYPE html> 
 <html lang="en">
 <head>
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -6,32 +7,108 @@
 	<link href="style.css" rel="stylesheet">
 <body>
 <h2>Arts Media and Creativity</h2>
+<div class="gallery">
 
-<h3><strong><a href=https://www.venicearts.org/>Venice Arts</a></h3></strong>
+<div class="gallery-item">
+<div class="desc"><h3><strong><a href=https://www.venicearts.org/>Venice Arts</a></h3></strong></div>
 		<ul>Grade:High school</ul>
 		<ul>Format: In person</ul>
 		<ul>Requirements: Program specific primarily for LA area Youth</ul>
-		<ul>Summary: Students learn photography, film making and digital storytelling while creating projects with mentors.</ul>
+		<ul>Summary: Students learn photography, film making and digital storytelling while creating projects with mentors.</ul></div>
 
-	<h3><strong><a href=https://www.cityhearts.org/>City Hearts: Kids say YES to the arts</a></h3></strong>
+
+<div class="gallery-item">	
+	<div class="desc"><h3><strong><a href=https://www.cityhearts.org/>City Hearts: Kids say YES to the arts</a></h3></strong></div>
 		<ul>Grade:K-12</ul>
 		<ul>Format: In person</ul>
 		<ul>Requirements: Depends on participating schools/programs</ul>
-		<ul>Summary: Offers acting, theater, on camera training and other art opportunities that allow students to develop creative and performance.</ul>
+		<ul>Summary: Offers acting, theater, on camera training and other art opportunities that allow students to develop creative and performance.</ul></div>
 
-	<h3><strong><a href=http://www.house.gov/educators-and-students/congressional-art-competition>Congressional Art Competition</a></h3></strong>
+
+<div class="gallery-item">
+	<div class="desc"><h3><strong><a href=http://www.house.gov/educators-and-students/congressional-art-competition>Congressional Art Competition</a></h3></strong></div>
 		<ul>Grade:7-12</ul>
 		<ul>Format: Submission/in person</ul>
 		<ul>Requirements: none</ul>
-		<ul>Summary: Combines paid work experience with arts organizations mentorship, and creative projects</ul>
+		<ul>Summary: Combines paid work experience with arts organizations mentorship, and creative projects</ul></div>
 
-	<h3><strong><a href=https://www.academymuseum.org/academy-museum-teen-council>Academy Museum Teen Council</a></h3></strong>
+
+<div class="gallery-item">
+	<div class="desc"><h3><strong><a href=https://www.academymuseum.org/academy-museum-teen-council>Academy Museum Teen Council</a></h3></strong></div>
 		<ul>Age Requirements: 14-18</ul>
 		<ul>Format: In person (meetings Friday afternoons)</ul>
 		<ul>Application period: Opens mid-summer and closes September 3rd</ul>
 		<ul>Duration: Year commitments starting in October (includes seasonal holidays)</ul>
 		<ul>Summary: This program allows teens to learn film making, by creating short films while receiving mentorship from professional film makers and hollywood directors. </ul>
-		<ul>Stipend: $500</ul>
+		<ul>Stipend: $500</ul></div>
+		
+
+
+</div>
+
+<!--STYLES-->
+<style>
+a:link {
+	color: pink;
+	background-color: transparent;
+	text-decoration: none;
+}
+a:visited {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color: none;
+  background-color: transparent;
+  text-decoration: underline;
+}
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+
+}
+
+div.gallery-item {
+  margin: 20px;
+  border: 1px solid #ccc;
+  width: 360px;
+}
+
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+
+
+h2{
+	font-size: 55px;
+background-color: white; /* Sets the background color */
+  color: black;            /* Sets the text color inside */
+  padding: 18px;
+text-align: center;
+</style>
+
+
+</body>
+</html>
 		
 
 
